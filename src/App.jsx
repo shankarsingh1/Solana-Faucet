@@ -48,11 +48,11 @@ import { WalletModalProvider, WalletDisconnectButton, WalletMultiButton } from '
 import { Airdrop } from "./Airdrop";
 import '@solana/wallet-adapter-react-ui/styles.css';
 import './App.css';
-
+const rpcUrl = import.meta.env.VITE_SOLANA_RPC_URL;
 function App() {
   return (
     <div>
-      <ConnectionProvider endpoint={"https://solana-devnet.g.alchemy.com/v2/mYxChysHbTy4ZnR533sHeoDmeB8IBnT_"}>
+      <ConnectionProvider endpoint={rpcUrl}>
         <WalletProvider wallets={[]} autoConnect>
           <WalletModalProvider>
             
